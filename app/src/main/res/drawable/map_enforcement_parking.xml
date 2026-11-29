@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="50dp" android:height="50dp" android:viewportWidth="200" android:viewportHeight="200">
+  <group android:name="layer_0" android:translateX="0" android:translateY="0">
+    <path android:pathData="M72 33 H108 Q138 33 138 65 Q138 96 108 96 H91 V131 H72 Z M91 51 V78 H107 Q120 78 120 65 Q120 51 107 51 Z" android:fillColor="@color/enforcement_icon" android:fillAlpha="1" android:fillType="evenOdd" />
+  </group>
+  <group android:name="layer_1" android:translateX="0" android:translateY="0">
+    <path android:pathData="M43 166 H160 V177 H43 Z M52 177 H69 V190 H52 Z M134 177 H151 V190 H134 Z" android:fillColor="@color/enforcement_icon" android:fillAlpha="1" android:fillType="nonZero" />
+  </group>
+  <group android:name="layer_2" android:translateX="0" android:translateY="0">
+    <path android:pathData="M28,83 A74,74 0 1,0 176,83 A74,74 0 1,0 28,83 Z M39,83 A63,63 0 1,0 165,83 A63,63 0 1,0 39,83 Z" android:fillColor="#ff1717" android:fillAlpha="1" android:fillType="evenOdd" />
+  </group>
+  <group android:name="layer_3" android:translateX="0" android:translateY="0">
+    <path android:pathData="M54.827478 26.635090 L158.364910 130.172522 L149.172522 139.364910 L45.635090 35.827478 Z" android:fillColor="#ff1717" android:fillAlpha="1" android:fillType="nonZero" />
+  </group>
+</vector>
